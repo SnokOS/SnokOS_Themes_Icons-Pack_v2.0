@@ -1,0 +1,21 @@
+{
+  "logo": {"type": "small", "padding": {"top": 1, "right": 3}},
+  "display": {
+    "separator": "  ",
+    "color": {"output": "38;2;230;233;242"},
+    "percent": {"type": 3, "color": {"green": "38;2;59;110;245", "yellow": "38;2;245;179;27", "red": "38;2;239;68;68"}}
+  },
+  "modules": [
+    {"type": "custom", "format": "{#38;2;189;147;249}╔═══════ DRACULA ═══════{#}"},
+    {"type": "os", "key": "║ \uf17c  OS", "keyColor": "38;2;189;147;249"},
+    {"type": "kernel", "key": "║ \uf013  Kernel", "keyColor": "38;2;189;147;249"},
+    {"type": "shell", "key": "║ \uf120  Shell", "keyColor": "38;2;189;147;249"},
+    {"type": "cpu", "key": "║ \uf2db  CPU", "keyColor": "38;2;255;121;198"},
+    {"type": "gpu", "key": "║ \uf108  GPU", "keyColor": "38;2;255;121;198"},
+    {"type": "memory", "key": "║ \uf1c0  Memory", "keyColor": "38;2;255;121;198", "percent": {"green": 50, "yellow": 80}},
+    {"type": "localip", "key": "║ \uf1eb  Network", "keyColor": "38;2;80;250;123"},
+    {"type": "custom", "format": "{#38;2;189;147;249}╚═══════════════════════{#}"},
+    {"type": "colors", "symbol": "circle"},
+    "break"
+  ]
+}

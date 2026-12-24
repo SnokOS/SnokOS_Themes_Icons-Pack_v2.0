@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=SnokOS-Dark
+Comment=SnokOSOS Dark Theme
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=SnokOS-Dark
+MetacityTheme=SnokOS-Dark
+IconTheme=SnokOS-Icons
+CursorTheme=SnokOS-Cursor
+ButtonLayout=close,minimize,maximize:

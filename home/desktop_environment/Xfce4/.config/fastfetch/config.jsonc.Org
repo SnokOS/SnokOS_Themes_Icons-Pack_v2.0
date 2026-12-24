@@ -1,0 +1,21 @@
+// snok-theme: sunset
+{
+  "logo": {"type": "small", "padding": {"top": 1, "right": 3}},
+  "display": {
+    "separator": "  ",
+    "color": {"output": "38;2;230;233;242"},
+    "percent": {"type": 3, "color": {"green": "38;2;59;110;245", "yellow": "38;2;245;179;27", "red": "38;2;239;68;68"}}
+  },
+  "modules": [
+    {"type": "title", "key": " ", "format": "{#1;38;2;59;110;245}☀ {user-name}{#38;2;124;132;153}@{#1;38;2;34;197;94}{host-name}{#}"},
+    {"type": "os", "key": "▰ \uf17c  OS", "keyColor": "38;2;255;209;102"},
+    {"type": "kernel", "key": "▰ \uf013  Kernel", "keyColor": "38;2;255;170;90"},
+    {"type": "shell", "key": "▰ \uf120  Shell", "keyColor": "38;2;255;135;95"},
+    {"type": "cpu", "key": "▰ \uf2db  CPU", "keyColor": "38;2;255;105;120"},
+    {"type": "memory", "key": "▰ \uf1c0  Memory", "keyColor": "38;2;236;72;153", "percent": {"green": 50, "yellow": 80}},
+    {"type": "disk", "key": "▰ \uf0a0  Disk", "keyColor": "38;2;190;90;220", "percent": {"green": 50, "yellow": 80}, "folders": "/"},
+    {"type": "localip", "key": "▰ \uf1eb  Network", "keyColor": "38;2;139;92;246"},
+    {"type": "colors", "symbol": "circle"},
+    "break"
+  ]
+}

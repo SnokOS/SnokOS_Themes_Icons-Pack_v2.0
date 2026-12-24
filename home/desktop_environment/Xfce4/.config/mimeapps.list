@@ -1,0 +1,11 @@
+[Added Associations]
+text/x-scheme=org.xfce.mousepad.desktop;
+application/xml=org.xfce.mousepad.desktop;
+text/plain=org.xfce.mousepad.desktop;
+image/png=org.xfce.ristretto.desktop;
+application/x-shellscript=sublime_text.desktop;
+image/jpeg=org.xfce.ristretto.desktop;
+
+[Default Applications]
+image/png=org.xfce.ristretto.desktop
+image/jpeg=org.xfce.ristretto.desktop

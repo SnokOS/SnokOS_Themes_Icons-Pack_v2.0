@@ -1,0 +1,8 @@
+{
+    "uuid": "shutdown-timer@webum.by",
+    "name": "Shutdown timer",
+    "description": "Applet to help you shutdown, restart and suspend your system with timer",
+    "hide-configuration": true,
+    "author": "none",
+    "last-edited": 1760620140
+}

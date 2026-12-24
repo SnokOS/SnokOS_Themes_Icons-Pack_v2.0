@@ -1,0 +1,2 @@
+sed -i 's/\(GRUB_TERMINAL_OUTPUT="console"\)/#\1\nGRUB_THEME="\/boot\/grub2\/themes\/snokos\/theme.txt"/' /etc/default/grub
+grub2-mkconfig -o /boot/grub2/grub.cfg

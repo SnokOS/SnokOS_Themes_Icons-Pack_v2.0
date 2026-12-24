@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:cc="http://creativecommons.org/ns#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:svg="http://www.w3.org/2000/svg"
+     xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="128" height="128" version="1.1">
+    <title>MonoDevelop Icon</title>
+    <desc>This icon is a part of Clarity icon theme for gtk</desc>
+    <!--
+
+    This icon is a part of Clarity vector icon theme for gtk
+
+    Copyright (C) 2010 Jakub Jankiewicz <http://jcubic.pl> 
+
+    licensed under the GNU GPL Version 3 <http://www.gnu.org/licenses/>.
+
+    -->
+    <metadata>
+        <rdf:RDF>
+            <cc:Work rdf:about="">
+                <dc:title>MonoDevelop Icon</dc:title>
+                <dc:description>This icon is a part of Clarity icon theme for gtk</dc:description>
+                <dc:creator>
+                    <cc:Agent>
+                        <dc:title>Jakub Jankiewicz</dc:title>
+                    </cc:Agent>
+                </dc:creator>
+                <dc:rights>
+                    <cc:Agent>
+                        <dc:title>Jakub Jankiewicz</dc:title>
+                    </cc:Agent>
+                </dc:rights>
+                <dc:date>2010</dc:date>
+                <dc:format>image/svg+xml</dc:format>
+                <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+                <cc:license rdf:resource="http://www.gnu.org/copyleft/gpl.html" />
+             </cc:Work>
+        </rdf:RDF>
+    </metadata>
+    <defs>
+        <linearGradient x1="0" y1="128" x2="128" y2="0" id="gradient" gradientUnits="userSpaceOnUse">
+            <stop id="start" style="stop-color:#004cb2;stop-opacity:1" offset="0" />
+            <stop id="stop" style="stop-color:#afecff;stop-opacity:1" offset="1" />
+        </linearGradient>
+    </defs>
+    <path d="M 9.9715972,68.862048 C 5.5959498,28.342421 42.654246,5.3506948 76.179121,26.15481 c 8.652884,-3.375235 17.139697,-7.314588 26.112439,-9.716861 2.60576,0 11.05499,20.13397 14.81885,35.312373 8.63217,47.559796 -28.262891,65.391868 -63.035751,46.930688 L 27.472317,111.56205 C 21.553471,97.758141 12.499719,83.867968 9.9715972,68.862048 z M 43.512813,89.862358 C 37.318619,76.597466 28.3139,62.75583 34.586314,47.983126 c 3.671295,-6.057761 8.669864,-8.727854 16.32429,-8.719974 8.992811,0.0092 15.684628,4.206486 17.954686,10.721903 -8.357522,1.420558 -14.776171,8.800636 -15.116792,16.786012 -9.980015,-8.72368 -4.966982,-18.18436 4.734234,-19.250078 -1.667219,-2.750965 -10.81095,-1.799886 -13.998936,2.740869 -7.534135,10.731105 6.234671,23.036606 9.023836,24.362303 2.724975,9.324862 9.506461,14.704872 15.779562,17.968462 7.259822,3.776933 15.616914,3.866948 22.972476,0.04021 C 115.32211,78.401261 106.80483,50.26811 96.53,30.12966 c -4.826391,2.393218 -6.388537,3.185297 -11.773309,5.459903 6.412484,10.910944 12.70002,24.167332 12.701202,31.577246 0.0027,16.550029 -13.302431,25.30578 -27.796199,18.292015 -4.650777,-2.250587 -9.440787,-8.268406 -9.440787,-10.847896 7.352813,-0.883801 14.410569,-5.231192 15.769525,-18.088464 6.789221,2.190542 10.04033,16.833366 -4.637815,20.767526 3.960885,1.906623 9.106025,1.67234 13.224992,-1.631717 C 95.028588,64.065623 81.016455,52.438928 76.613233,50.209732 76.934376,43.307617 68.903937,35.366995 62.776656,32.179266 48.843929,24.930743 32.066489,31.460889 24.943373,46.307955 c -7.925076,16.035839 0.450654,34.461948 7.651611,49.237646 4.150413,-2.188446 6.048831,-2.822492 10.917829,-5.683243 z M 59.472706,68.296155 C 60.257818,60.859636 65.393684,55.900298 69.8235,56.061634 70.135992,62.78873 64.892834,67.267631 59.472706,68.296155 z" style="fill:url(#gradient);fill-opacity:1;stroke:none"/>
+</svg>

@@ -1,0 +1,21 @@
+{
+  "logo": {"type": "small", "padding": {"top": 1, "right": 3}},
+  "display": {
+    "separator": "  ",
+    "color": {"output": "38;2;230;233;242"},
+    "percent": {"type": 3, "color": {"green": "38;2;59;110;245", "yellow": "38;2;245;179;27", "red": "38;2;239;68;68"}}
+  },
+  "modules": [
+    {"type": "custom", "format": "{#38;2;34;211;238}≈≈≈≈≈≈≈≈ OCEAN ≈≈≈≈≈≈≈≈{#}"},
+    {"type": "os", "key": "≋ \uf17c  OS", "keyColor": "38;2;34;211;238"},
+    {"type": "kernel", "key": "≋ \uf013  Kernel", "keyColor": "38;2;34;211;238"},
+    {"type": "uptime", "key": "≋ \uf017  Uptime", "keyColor": "38;2;34;211;238"},
+    {"type": "shell", "key": "≋ \uf120  Shell", "keyColor": "38;2;34;211;238"},
+    {"type": "cpu", "key": "≋ \uf2db  CPU", "keyColor": "38;2;56;139;253"},
+    {"type": "memory", "key": "≋ \uf1c0  Memory", "keyColor": "38;2;56;139;253", "percent": {"green": 50, "yellow": 80}},
+    {"type": "disk", "key": "≋ \uf0a0  Disk", "keyColor": "38;2;56;139;253", "percent": {"green": 50, "yellow": 80}, "folders": "/"},
+    {"type": "localip", "key": "≋ \uf1eb  Network", "keyColor": "38;2;56;139;253"},
+    {"type": "custom", "format": "{#38;2;56;139;253}≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈≈{#}"},
+    "break"
+  ]
+}

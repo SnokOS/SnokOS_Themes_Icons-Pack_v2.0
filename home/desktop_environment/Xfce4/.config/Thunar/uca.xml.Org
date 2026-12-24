@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<actions>
+<action>
+	<icon>utilities-x-terminal</icon>
+	<name>Open Terminal Here</name>
+	<submenu></submenu>
+	<unique-id>1797313840868519-1</unique-id>
+	<command>exo-open --working-directory %f --launch TerminalEmulator</command>
+	<description>Open a terminal in the current directory</description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+</action>
+<action>
+	<icon>gksu-root-terminal</icon>
+	<name>Open Terminal as Root</name>
+	<submenu></submenu>
+	<unique-id>1797314268603717-3</unique-id>
+	<command>xfce4-terminal --working-directory=%f -e &quot;sudo -i&quot;</command>
+	<description></description>
+	<range>*</range>
+	<patterns>*</patterns>
+	<directories/>
+</action>
+<action>
+	<icon>dialog-password</icon>
+	<name>Open as Root</name>
+	<submenu></submenu>
+	<unique-id>thunar-open-as-root-002</unique-id>
+	<command>pkexec env DISPLAY=$DISPLAY XAUTHORITY=$XAUTHORITY thunar %f</command>
+	<description>Open the selected directory with root privileges</description>
+	<range></range>
+	<patterns>*</patterns>
+	<startup-notify/>
+	<directories/>
+</action>
+<action>
+	<icon>snok-converter</icon>
+	<name>Snok-Converter</name>
+	<submenu></submenu>
+	<unique-id>snok-converter-001</unique-id>
+	<command>/usr/bin/snok-convert %F</command>
+	<description>Convert files via Snok-Converter</description>
+	<range></range>
+	<patterns>*</patterns>
+	<startup-notify/>
+	<directories/>
+	<audio-files/>
+	<image-files/>
+	<other-files/>
+	<text-files/>
+	<video-files/>
+</action>
+</actions>

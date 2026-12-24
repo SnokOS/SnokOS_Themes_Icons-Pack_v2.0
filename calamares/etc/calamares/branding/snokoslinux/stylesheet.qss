@@ -1,0 +1,93 @@
+/* SPDX-License-Identifier: GPL-3.0-or-later
+ * Layout adapted from Devario OS's Calamares stylesheet (Seafoam Labs,
+ * https://github.com/Seafoam-Labs/devario-os), recolored with the SnokOS
+ * palette from the greeter CSS. Devario paints buttons and indicators in a
+ * patched Calamares; Debian's stock build doesn't have that, so they're
+ * styled here instead.
+ *
+ * Butterbox: base #222b2b  surface #2e3938  overlay #34403f  border #3f4d4b  outline #4f5f5d
+ * text #d4e0fa  subtle #9aa5a0  gold #88a6ea  selected #3f4d4b / #88a6ea
+ * red #e8574a (errors). Border, outline and subtle are steps on the slate
+ * ramp that Butterbox itself doesn't name.
+ */
+
+QWidget { color: #d4e0fa; font-family: "Inter"; font-size: 14px;
+          selection-background-color: #3f4d4b; selection-color: #88a6ea; }
+QWidget#mainApp, QDialog, QMessageBox { background: #222b2b; }
+QWidget#viewManager { background: #2e3938; border: 1px solid #3f4d4b; border-radius: 20px; margin: 12px 12px 6px 0; }
+QWidget#viewManagerStack, QScrollArea, QScrollArea > QWidget > QWidget { background: transparent; border: none; }
+QWidget#viewManagerStack { padding: 16px 20px 12px 20px; }
+QLabel { background: transparent; }
+
+QPushButton {
+    background: #34403f; color: #d4e0fa; border: 1px solid #3f4d4b;
+    border-radius: 18px; padding: 8px 20px; min-height: 20px;
+}
+QPushButton:hover { background: #3f4d4b; }
+QPushButton:pressed { background: #4f5f5d; }
+QPushButton:focus { border-color: #88a6ea; }
+QPushButton:disabled { background: transparent; color: #5f6e6c; border-color: #3f4d4b; }
+QPushButton#view-button-back, QPushButton#view-button-next, QPushButton#view-button-cancel { margin: 0 6px 10px 0; }
+QPushButton#view-button-next:enabled { background: #88a6ea; color: #222b2b; border-color: #88a6ea; font-weight: 600; }
+QPushButton#view-button-next:hover { background: #a7c0fc; border-color: #a7c0fc; }
+QPushButton#view-button-cancel { background: transparent; }
+QPushButton#view-button-cancel:hover { background: #34403f; }
+
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QDateTimeEdit {
+    background: #222b2b; color: #d4e0fa; border: 1px solid #4f5f5d;
+    border-radius: 18px; padding: 8px 12px; min-height: 20px;
+}
+/* The passphrase pair shares a row the partition page squeezes: the padding
+   above clipped the dots */
+QLineEdit#m_passphraseLineEdit, QLineEdit#m_confirmLineEdit { padding: 2px 12px; min-height: 0; border-radius: 13px; }
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QDateTimeEdit:focus { border-color: #88a6ea; }
+QLineEdit:disabled, QComboBox:disabled, QSpinBox:disabled { color: #5f6e6c; border-color: #3f4d4b; }
+QComboBox::drop-down { border: none; width: 26px; }
+QComboBox::down-arrow { image: url(/etc/calamares/branding/snokoslinux/chevron.svg); width: 12px; height: 12px; }
+QComboBox QAbstractItemView { background: #34403f; border: 1px solid #4f5f5d; padding: 4px; }
+
+QTextEdit, QPlainTextEdit, QTextBrowser {
+    background: #222b2b; color: #d4e0fa; border: 1px solid #4f5f5d;
+    border-radius: 12px; padding: 8px;
+}
+QTextEdit:focus, QPlainTextEdit:focus { border-color: #88a6ea; }
+
+QAbstractItemView { background: #222b2b; alternate-background-color: #2e3938; border: 1px solid #3f4d4b; border-radius: 12px; }
+QAbstractItemView::item { min-height: 28px; padding: 2px 6px; }
+QAbstractItemView::item:selected { background: #3f4d4b; color: #88a6ea; }
+QAbstractItemView::item:hover:!selected { background: #34403f; }
+QHeaderView::section { background: #2e3938; color: #9aa5a0; border: none; border-bottom: 1px solid #4f5f5d; padding: 8px; }
+QTableView QTableCornerButton::section { background: #2e3938; border: none; }
+
+QCheckBox, QRadioButton { spacing: 8px; background: transparent; }
+QCheckBox::indicator, QRadioButton::indicator { width: 16px; height: 16px; border: 2px solid #9aa5a0; background: transparent; }
+QCheckBox::indicator { border-radius: 5px; }
+QRadioButton::indicator { border-radius: 10px; }
+QCheckBox::indicator:hover, QRadioButton::indicator:hover { border-color: #88a6ea; }
+QCheckBox::indicator:checked { background: #88a6ea; border-color: #88a6ea; }
+QRadioButton::indicator:checked { background: qradialgradient(cx:0.5, cy:0.5, radius:0.5, fx:0.5, fy:0.5,
+    stop:0 #88a6ea, stop:0.45 #88a6ea, stop:0.55 transparent, stop:1 transparent); border-color: #88a6ea; }
+QCheckBox::indicator:disabled, QRadioButton::indicator:disabled { border-color: #4f5f5d; }
+
+QGroupBox { border: 1px solid #3f4d4b; border-radius: 16px; margin-top: 14px; padding: 14px 10px 10px; }
+QGroupBox::title { subcontrol-origin: margin; subcontrol-position: top left; left: 14px; padding: 0 6px; color: #9aa5a0; }
+
+QProgressBar { background: #34403f; border: none; border-radius: 6px; min-height: 12px; text-align: center; }
+QProgressBar::chunk { background: #88a6ea; border-radius: 6px; }
+
+QScrollBar:vertical { background: transparent; width: 12px; margin: 0; }
+QScrollBar:horizontal { background: transparent; height: 12px; margin: 0; }
+QScrollBar::handle { background: #4f5f5d; border: 2px solid #2e3938; border-radius: 6px; min-width: 20px; min-height: 20px; }
+QScrollBar::handle:hover { background: #9aa5a0; }
+QScrollBar::add-line, QScrollBar::sub-line { width: 0; height: 0; }
+QScrollBar::add-page, QScrollBar::sub-page { background: transparent; }
+
+QToolTip { background: #34403f; color: #d4e0fa; border: 1px solid #4f5f5d; padding: 8px; }
+QMenu { background: #2e3938; border: 1px solid #4f5f5d; padding: 6px; }
+QMenu::item { padding: 8px 24px; border-radius: 8px; }
+QMenu::item:selected { background: #3f4d4b; color: #88a6ea; }
+QMenu::item:disabled { color: #5f6e6c; }
+QTabWidget::pane { border: 1px solid #3f4d4b; border-radius: 12px; }
+QTabBar::tab { background: #222b2b; padding: 8px 16px; }
+QTabBar::tab:selected { background: #3f4d4b; color: #88a6ea; }
+QSplitter::handle { background: #3f4d4b; }

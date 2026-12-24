@@ -1,0 +1,8 @@
+{
+    "description": "Launch your IDE (VSCode, VSCode Insiders, VSCodium, Sublime Text and VSCodium Insiders) within the current directory.",
+    "uuid": "ide-launcher-advanced@adrianopaonessa",
+    "name": "Advanced IDE Launcher",
+    "author": "adrianopaonessa",
+    "version": "1.0.4",
+    "last-edited": 1776734940
+}

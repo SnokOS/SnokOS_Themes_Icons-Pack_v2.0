@@ -1,0 +1,13 @@
+[Configuration]
+LastActiveMode=THUNAR_RENAMER_MODE_EXTENSION
+LastActiveRenamer=TagRenamer
+
+[ThunarSbrCaseRenamer]
+Mode=THUNAR_SBR_CASE_RENAMER_MODE_TITLE
+
+[TagRenamer]
+Lowercase=FALSE
+ReplaceSpaces=FALSE
+Text=
+Format=TAG_RENAMER_FORMAT_TITLE
+

@@ -1,0 +1,25 @@
+[Nemo Action]
+Name=Open in VSCodium
+Name[ca]=Obre a VSCodium
+Name[da]=Åbn i VSCodium
+Name[es]=Abrir VSCodium
+Name[hu]=Megnyitás a VSCodiumban
+Name[it]=Apri in VSCodium
+Name[ja]=VSCodium で開く
+Name[nl]=Openen in VSCodium
+Name[pt_BR]=Abrir no VSCodium
+Name[vi]=Mở trong VSCodium
+Comment=Open VSCodium in the selected folder
+Comment[ca]=Obre VSCodium a la carpeta seleccionada
+Comment[da]=Åbn VSCodium i den valgte mappe
+Comment[es]=Abrir VSCodium en la carpeta seleccionada
+Comment[hu]=Nyissa meg a VSCodiumot a kiválasztott mappában
+Comment[it]=Apre VSCodium nella cartella selezionata
+Comment[ja]=選択したフォルダーを VSCodium で開きます
+Comment[nl]=Open VSCodium in de geselecteerde map
+Comment[pt_BR]=Abrir o VSCodium na pasta selecionada
+Comment[vi]=Mở VSCodium trong thư mục được chọn
+Exec=codium %P
+Icon-Name=vscodium
+Selection=Any
+Extensions=dir;

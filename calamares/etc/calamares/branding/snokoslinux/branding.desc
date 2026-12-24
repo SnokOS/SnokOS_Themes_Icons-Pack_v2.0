@@ -1,0 +1,39 @@
+---
+componentName: snokoslinux
+
+welcomeStyleCalamares: false
+welcomeExpandingLogo: false
+windowExpanding: normal
+windowSize: 1040px,700px
+windowPlacement: center
+sidebar: qml
+navigation: widget
+
+strings:
+  productName:          SnokOS
+  shortProductName:     SnokOS
+  version:              "13"
+  shortVersion:         "13"
+  versionedName:        SnokOS XFCE
+  shortVersionedName:   SnokOS XFCE
+  bootloaderEntryName:  SnokOS
+  productUrl:           https://snokos.github.io/SnokOS/
+  supportUrl:           https://github.com/SnokOS
+  releaseNotesUrl:      https://github.com/SnokOS/SnokOS
+
+images:
+  productLogo:    "logo.png"
+  productIcon:    "logo.png"
+  productWelcome: "logo.png"
+
+slideshow: "show.qml"
+slideshowAPI: 1
+
+# Butterbox, same tokens as the greeter CSS and the desktop theme.
+# Only used by widget-style fallbacks; the QML sidebar and stylesheet.qss
+# carry their own copies.
+style:
+  SidebarBackground:        "#222b2b"
+  SidebarText:              "#9aa5a0"
+  SidebarTextCurrent:       "#88a6ea"
+  SidebarBackgroundCurrent: "#3f4d4b"

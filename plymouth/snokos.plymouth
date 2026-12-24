@@ -1,0 +1,11 @@
+[Plymouth Theme]
+Name=snokos
+Description=snokos logo CrunchBang like Plymouth.
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/snokos
+ScriptFile=/usr/share/plymouth/themes/snokos/snokos.script
+
+[script-env-vars]
+example_env_var=example env var value

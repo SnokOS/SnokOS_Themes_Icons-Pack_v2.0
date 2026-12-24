@@ -1,0 +1,8 @@
+{
+    "description": "Open VSCodium in the selected folder",
+    "uuid": "vscodium@trymeouteh",
+    "name": "Open in VSCodium",
+    "author": "trymeouteh",
+    "version": "1.0",
+    "last-edited": 1776734940
+}

@@ -1,0 +1,20 @@
+{
+  "logo": {"type": "small", "padding": {"top": 1, "right": 3}},
+  "display": {
+    "separator": "  ",
+    "color": {"output": "38;2;230;233;242"},
+    "percent": {"type": 3, "color": {"green": "38;2;59;110;245", "yellow": "38;2;245;179;27", "red": "38;2;239;68;68"}}
+  },
+  "modules": [
+    {"type": "custom", "format": "{#1;38;2;59;110;245}▞▞ {#1;38;2;99;102;241}S {#1;38;2;139;92;246}N {#1;38;2;192;80;220}O {#1;38;2;236;72;153}K {#1;38;2;239;68;68}▞▞{#}"},
+    {"type": "os", "key": "▍\uf17c  OS", "keyColor": "38;2;139;92;246"},
+    {"type": "wm", "key": "▍\uf2d0  Desktop", "keyColor": "38;2;139;92;246"},
+    {"type": "shell", "key": "▍\uf120  Shell", "keyColor": "38;2;139;92;246"},
+    {"type": "cpu", "key": "▍\uf2db  CPU", "keyColor": "38;2;236;72;153"},
+    {"type": "gpu", "key": "▍\uf108  GPU", "keyColor": "38;2;236;72;153"},
+    {"type": "memory", "key": "▍\uf1c0  Memory", "keyColor": "38;2;236;72;153", "percent": {"green": 50, "yellow": 80}},
+    {"type": "localip", "key": "▍\uf1eb  Network", "keyColor": "38;2;236;72;153"},
+    {"type": "colors", "symbol": "circle"},
+    "break"
+  ]
+}
